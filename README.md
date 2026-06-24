@@ -58,8 +58,3 @@ La ejecución del script anida una tupla dentro de otra lista de control. A nive
 * **Estructuras Anidadas (Tuplas dentro de Listas)**: Al combinar elementos preexistentes que ya son tuplas dentro de un nuevo `zip()`, Python genera una colección multidimensional donde cada celda almacena un tipo de dato compuesto, manteniendo la integridad del bloque informativo.
 * **Función Integrada `range()**`: Generador secuencial eficiente. `range(1, 8)` define un intervalo numérico cerrado en su extremo inferior (1) y abierto en el superior (8), produciendo exactamente los enteros del 1 al 7 para automatizar los identificadores.
 * **Persistencia Mutable (`.append()`)**: Permite que el catálogo base de datos crezca en tiempo de ejecución de manera ordenada al final de la colección sin romper los enlaces previamente creados por el asignador paralelo.
-
-
-Ahora que ya tienes todos los proyectos subidos en repositorios separados, ¿pasamos a crear el repositorio indexador del perfil para que sirva de portada formal y los ordene a todos?
-
-```
